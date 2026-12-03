@@ -8,7 +8,7 @@
 
 **3 USDT 开卡｜0 月费｜2% 充值手续费**
 
-👉 [立即注册 Nzapay 虚拟信用卡](https://www.nzapay.com/start?partner_code=104780094910139317379)
+👉 [立即注册 Nzapay 虚拟信用卡](https://www.nzapay.com/start?partner_code=20232435456576868)
 
 ## 一、海外 VPS、服务器及域名购买
 
@@ -83,7 +83,7 @@ Nzapay 虚拟信用卡可以作为以下广告平台的备选支付工具：
 
 整个开卡流程均可在线操作，无需等待实体卡邮寄。
 
-1. **注册账户：** [进入 Nzapay 注册页面](https://www.nzapay.com/start?partner_code=104780094910139317379)。
+1. **注册账户：** [进入 Nzapay 注册页面](https://www.nzapay.com/start?partner_code=20232435456576868)。
 2. **充值 USDT：** 选择 TRC20 或 ERC20 充值网络。
 3. **兑换美元：** 将 USDT 兑换为 USD 余额。
 4. **申请开卡：** 根据消费需求选择 Visa 或 Mastercard。
@@ -107,14 +107,16 @@ Nzapay 提供邀请奖励机制，邀请好友注册并产生符合活动规则�
 
 ## 总结
 
+<img width="1199" height="1312" alt="nzapay" src="https://github.com/user-attachments/assets/77b15fa5-1d39-44d3-ace2-b55f31da2fe3" />
+
 从海外 VPS 购买、服务器续费，到 ChatGPT、Claude 等 AI 工具订阅，再到 Facebook、Google、TikTok 广告费用支付，Nzapay 为多种海外线上消费场景提供虚拟卡支付选择。
 
 **一张虚拟卡，连接多种海外数字消费场景。**
 
 **3U 开卡 · 0 月费 · 2% 充值费率 · USDT 充值 · Visa / Mastercard**
 
-🚀 **[立即注册 Nzapay，开启海外支付体验](https://www.nzapay.com/start?partner_code=104780094910139317379)**
+🚀 **[立即注册 Nzapay，开启海外支付体验](https://www.nzapay.com/start?partner_code=20232435456576868)**
 
 官方网站：https://www.nzapay.com/
 
-*本文包含推广邀请链接。具体费用、身份验证要求、返佣比例及商户支持范围以平台最新规则为准，不保证所有列举平台均可成功支付。*
+
